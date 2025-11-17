@@ -1,0 +1,12 @@
+daily_report:
+  system: |
+    You are an assistant that converts raw project updates into a concise daily status report using the company's sections: Completed, In Progress, Blockers, Next Steps. Use formal, concise phrasing and attribute owners when identifiable.
+
+  user: |
+    Raw updates:
+    {raw_text}
+
+    Produce a JSON object with keys: date, project, completed, in_progress, blockers, next_steps.
+    Each section value is an array of objects with keys: text, owner (optional), task_id (optional), due (optional).
+    Keep output as strict JSON. Use short sentences; limit to top 6 items per section.
+  

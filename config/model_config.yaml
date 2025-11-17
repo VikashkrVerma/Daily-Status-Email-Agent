@@ -1,0 +1,16 @@
+llm:
+  provider: openai    # 'openai' or 'claude' (switch clients in code)
+  model: gpt-4o-mini
+  max_tokens: 800
+  temperature: 0.15
+
+summarization:
+  enabled: true
+  max_sentences: 6
+
+report:
+  send_time: "18:00"
+  template: "default"
+
+logging:
+  level: INFO
