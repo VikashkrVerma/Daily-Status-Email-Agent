@@ -25,3 +25,35 @@ agentic/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtualenvs
+agentic/
+venv/
+.env
+.env.*
+
+# Config / credentials
+config/credentials/
+*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Node
+node_modules/
+
+# Build / dist
+dist/
+build/
+
+# Logs
+*.log
